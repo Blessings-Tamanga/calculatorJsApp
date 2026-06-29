@@ -5,12 +5,12 @@ function show(char){
      fieldinput.value += char;
 }
 
-function clear(){
-    fieldinput.value = "";
+function clearContent(){
+       fieldinput.value = "";
 }
 
 function deleteContent(){
-    fieldinput.value -= char;
+    fieldinput.value = fieldinput.value.slice(0, -1);
 }
 
 function calculate(){
