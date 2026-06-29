@@ -1,7 +1,15 @@
-*{
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+}
 
+body {
+    height: 100vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center;     
+    background-color: #f5f5f5;
 }
 
 .app{
@@ -13,21 +21,32 @@
 		flex-direction: column;
 		flex-wrap:wrap;
 		border: 2px solid black;
+        border-radius: 5px;
 }
 
 input{
 		padding:20px;
-		width: 80%;
+		width: 100%;
+        margin-bottom: 10px;
+        border: 2px solid black;
 		
 }
 
 .btns{
 		display: flex;
-		margin:10px;
-		
+        align-items: center;
+        justify-content: center;
+		width: 100%;
 }
+
 
 button{
 		padding:20px;
 		width:50px;
+       border-radius: 5px;
+}
+
+.equalBtn{
+    width: 80%;
+    margin: 10px;
 }
