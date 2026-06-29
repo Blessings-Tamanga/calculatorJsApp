@@ -1,48 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css.css">
     <title>Calculator App</title>
 </head>
+
 <body>
-    
-		<div class="app">
-		<input type="text" id="fieldInput" >    
-		
-		<div class="btns">
-		<div class="operators">
-		<button class="onclick = show("+")">+</button>
-		<button>-</button>
-		<button>/</button>
-		<button>√</button>
-		<button>+</button>
-		<button>÷</button>
-				<button>=</button>
-						<button>^</button>
-		</div>
-		
-		<div class="numbers">
-		<button>1</button>
-		<button>2</button>
-		<button>3</button>
-		<button>4</button>
-		<button>5</button>
-		<button>6</button>
-		<button>7</button>
-		<button>8</button>
-		<button>9</button>
-		<button>0</button>
-			<button>C</button>
-					<button>B</button>
-				</div>
-		</div>
-		</div>
-		<script>
-		
-		
-		
-		</script>
+
+    <div class="app">
+        <input type="text" id="fieldInput">
+
+        <div class="btns">
+            <div class="operators">
+                <button onclick="show('+')">+</button>
+                <button onclick="show('-')">-</button>
+                <button onclick="show('/')">/</button>
+                <button onclick="show('√')">√</button>
+                <button onclick="show('+')">+</button>
+                <button onclick="show('(')">(</button>
+                <button onclick="show(')')">)</button>
+                <button onclick="show('**')">**</button>
+                <button onclick="calculate()">=</button>
+            </div>
+
+            <div class="numbers">
+                <button onclick="show(1)">1</button>
+                <button onclick="show(2)">2</button>
+                <button onclick="show(3)">3</button>
+                <button onclick="show(4)">4</button>
+                <button onclick="show(5)">5</button>
+                <button onclick="show(6)">6</button>
+                <button onclick="show(7)">7</button>
+                <button onclick="show(8)">8</button>
+                <button onclick="show(9)">9</button>
+                <button onclick="show(0)">0</button>
+                <button onclick="clear()">C</button>
+                <button onclick="deleteContent()">B</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js">
+
+
+
+    </script>
 </body>
+
 </html>
